@@ -4,17 +4,17 @@
 <title>桌面工具集 · LCAR979</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#172733;background:#faf9f5;font:16px/1.65 system-ui,sans-serif}main,header{width:min(860px,90%);margin:auto}
-header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px}header{padding:23px 0;border-bottom:1px solid #d8dcd9}strong{display:flex;align-items:center;gap:10px;letter-spacing:.06em}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:14px}header{padding:23px 0;border-bottom:1px solid #d8dcd9}strong{display:flex;align-items:center;gap:10px;letter-spacing:.06em}
 strong:before{content:"";width:25px;height:25px;border-radius:7px;background:linear-gradient(135deg,#172733 45%,transparent 45% 55%,#29776c 55%)}
 a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
 h1{font-size:clamp(36px,5vw,60px);letter-spacing:-.04em;line-height:1.2;margin:56px 0 32px}
 section{display:grid;gap:20px;grid-template-columns:repeat(2,1fr)}
 article{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:white;border:1px solid #e3e5df}
 figure{margin:0;display:grid;place-items:center;aspect-ratio:1.92;background:var(--paper);color:var(--ink)}
-svg{width:100%;display:block}h2{font-size:27px;letter-spacing:-.04em;margin:4px 0 8px}p{margin:0;color:#485763}small,footer{font-size:14px;color:#58666c}
+svg{width:100%;display:block}h2{font-size:27px;letter-spacing:-.04em;margin:4px 0 8px}p{margin:0;color:#485763}small{font-size:14px;color:#58666c}
 article>div{padding:23px;display:flex;flex-direction:column;flex:1}
 nav{margin-top:auto;padding-top:26px;font-size:15px}nav a:first-child{padding:9px 16px;background:#192f39;color:white;border-radius:10px}
-footer{margin:28px 0 40px;flex-wrap:wrap}
+main{padding-bottom:40px}
 @media(max-width:920px){section{grid-template-columns:1fr}article{display:grid;grid-template-columns:36% 1fr}figure{aspect-ratio:auto}h1{margin:34px 0 24px}}
 @media(max-width:620px){article{display:flex}figure{aspect-ratio:2.1}svg{max-height:100%}article>div{padding:20px}header{padding:17px 0}}
 </style>
@@ -26,5 +26,5 @@ footer{margin:28px 0 40px;flex-wrap:wrap}
 <article style="--paper:#d4eee3;--ink:#116852"><figure aria-hidden="true"><svg viewBox="0 0 350 180" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><rect x="67" y="34" width="216" height="112" rx="20" fill="white" stroke="none"/><path opacity=".12" d="M88 64H262 M88 90H262 M88 116H262"/><path d="M88 115L113 108 132 112 155 92 171 101 194 58 212 87 230 81 258 84" stroke-width="5"/><circle cx="194" cy="58" r="6" fill="white" stroke-width="4"/></svg></figure>
 <div><small>macOS 14+ · 内存透镜</small><h2>MemFinch</h2><p>按应用汇总内存占用。电脑突然变慢时，回看压力曲线，找出占用增长最多的应用。</p><nav aria-label="MemFinch"><a href="https://github.com/LCAR979/MemFinch/releases/latest">下载 ↗</a><a href="https://github.com/LCAR979/MemFinch">源代码 ↗</a></nav></div></article>
 </section>
-<footer><a href="https://opensource.org/license/mit">MIT 许可证 ↗</a></footer></main>
+</main>
 </html>
